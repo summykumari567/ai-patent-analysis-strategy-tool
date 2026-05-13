@@ -1,0 +1,16 @@
+{
+    "patents": [
+      {
+        "id": "US1001",
+        "title": "AI-based Healthcare Monitoring"
+      },
+      {
+        "id": "US1002",
+        "title": "Smart Patent Analysis Engine"
+      },
+      {
+        "id": "US1003",
+        "title": "Machine Learning Fraud Detection"
+      }
+    ]
+  }
